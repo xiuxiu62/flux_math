@@ -1,0 +1,9 @@
+!/.cmake
+/assets/*
+!/assets/shaders
+/build
+/vendor
+
+!.gitignore
+!.ignore
+!.clang-format

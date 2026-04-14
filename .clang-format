@@ -1,0 +1,6 @@
+---
+Language: Cpp
+ColumnLimit: 146
+IndentWidth: 4
+AllowShortFunctionsOnASingleLine: true
+AllowShortIfStatementsOnASingleLine: true
